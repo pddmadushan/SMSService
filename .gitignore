@@ -1,0 +1,25 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/GSMCommServer/bin/Debug
+/GSMCommServer/obj/Debug
+/GSMCommShared/.vs
+/GSMCommShared/bin
+/GSMCommShared/obj
+/GSMCommunication/bin/Debug
+/GSMCommunication/.vs
+/PDUConverter/.vs
+/PDUConverter/bin
+/SMSPDU/.svn
+/SMSPDU/.vs
+/SMSPDU/bin
+/SMSPDU/obj
+/Solution1/.vs/Solution1
+/Solution1/WindowsFormsApplication1/.vs
+/Solution1/WindowsFormsApplication1/bin
+/Solution1/WindowsFormsApplication1/obj
+/XtreamDataAccess/.vs
+/XtreamDataAccess/bin
+/XtreamDataAccess/obj

@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.21005.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SMSSender", "WindowsFormsApplication1\SMSSender.csproj", "{31944339-0C1C-486D-9393-E2FED31BACC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XtreamDataAccess", "..\XtreamDataAccess\XtreamDataAccess.csproj", "{2CAFC64E-5B9A-4080-823E-D1463CE53227}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SMSPDULib", "..\SMSPDU\SMSPDULib.csproj", "{B97FF6EB-F55D-46C8-B63D-6DDF4B7802C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GSMCommunication", "..\GSMCommunication\GSMCommunication.csproj", "{32B76F1E-B022-47C6-86EC-28639D348067}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GSMCommShared", "..\GSMCommShared\GSMCommShared.csproj", "{71EA4054-A98A-46BA-84FA-81652DB72B72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PDUConverter", "..\PDUConverter\PDUConverter.csproj", "{5E657EFE-0A30-466D-B025-FF177E23A727}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31944339-0C1C-486D-9393-E2FED31BACC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31944339-0C1C-486D-9393-E2FED31BACC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31944339-0C1C-486D-9393-E2FED31BACC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31944339-0C1C-486D-9393-E2FED31BACC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CAFC64E-5B9A-4080-823E-D1463CE53227}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CAFC64E-5B9A-4080-823E-D1463CE53227}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CAFC64E-5B9A-4080-823E-D1463CE53227}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CAFC64E-5B9A-4080-823E-D1463CE53227}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B97FF6EB-F55D-46C8-B63D-6DDF4B7802C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B97FF6EB-F55D-46C8-B63D-6DDF4B7802C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B97FF6EB-F55D-46C8-B63D-6DDF4B7802C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B97FF6EB-F55D-46C8-B63D-6DDF4B7802C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32B76F1E-B022-47C6-86EC-28639D348067}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32B76F1E-B022-47C6-86EC-28639D348067}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32B76F1E-B022-47C6-86EC-28639D348067}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32B76F1E-B022-47C6-86EC-28639D348067}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71EA4054-A98A-46BA-84FA-81652DB72B72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71EA4054-A98A-46BA-84FA-81652DB72B72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71EA4054-A98A-46BA-84FA-81652DB72B72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71EA4054-A98A-46BA-84FA-81652DB72B72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E657EFE-0A30-466D-B025-FF177E23A727}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E657EFE-0A30-466D-B025-FF177E23A727}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E657EFE-0A30-466D-B025-FF177E23A727}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E657EFE-0A30-466D-B025-FF177E23A727}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
